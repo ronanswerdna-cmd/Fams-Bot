@@ -1,0 +1,6 @@
+{
+  "name": "FAMS BOT",
+  "description": "Application Android native modulaire (Kotlin / Jetpack Compose) de gestion et d'analyse de tâches Fams Up avec architecture Glassmorphism — Designed & Developed by CRYPTO MG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

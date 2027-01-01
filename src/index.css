@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-fams-orange: #FF6B1A;
+  --color-fams-orange-glow: #FF8F3F;
+  --color-fams-orange-deep: #D94F08;
+  --color-fams-canvas: #0E0F12;
+  --color-fams-deep: #13151A;
+  --color-fams-elevated: #191C22;
+  --color-fams-text: #F4F5F7;
+  --color-fams-muted: #A0A6B2;
+  --color-fams-subtle: #6E7582;
+}
+
+@layer base {
+  html, body {
+    background-color: #0E0F12;
+    color: #F4F5F7;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Liquid Glass realistic layered surface */
+.fams-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.085) 0%,
+    rgba(27, 30, 38, 0.68) 46%,
+    rgba(16, 18, 24, 0.78) 100%
+  );
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.03),
+    0 12px 32px -12px rgba(0, 0, 0, 0.65);
+}
+
+.fams-glass-accent {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 143, 63, 0.13) 0%,
+    rgba(27, 30, 38, 0.72) 45%,
+    rgba(16, 18, 24, 0.84) 100%
+  );
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 143, 63, 0.36);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 200, 160, 0.35),
+    0 16px 40px -14px rgba(255, 107, 26, 0.18),
+    0 12px 32px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* Lightweight fallback for low-end Android devices (no expensive backdrop blur) */
+.fams-glass-lite {
+  background: linear-gradient(180deg, #1E2129 0%, #171A20 100%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.45);
+}
+
+.fams-glass-lite-accent {
+  background: linear-gradient(180deg, #241C18 0%, #181A20 100%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid rgba(255, 143, 63, 0.34);
+  box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.45);
+}
+
+.fams-btn-primary {
+  background: linear-gradient(180deg, #FF8F3F 0%, #FF6B1A 100%);
+  color: #12100E;
+  border: 1px solid rgba(255, 232, 214, 0.45);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.45),
+    0 10px 24px -10px rgba(255, 107, 26, 0.55);
+}
+
+.fams-btn-primary:hover {
+  background: linear-gradient(180deg, #FFA059 0%, #FF7729 100%);
+}
+
+.fams-btn-secondary {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.04) 100%);
+  color: #F4F5F7;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+}
+
+.fams-btn-secondary:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.07) 100%);
+}
+
+.fams-btn-danger {
+  background: linear-gradient(180deg, rgba(248, 113, 113, 0.14) 0%, rgba(248, 113, 113, 0.06) 100%);
+  color: #FCA5A5;
+  border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+.fams-btn-danger:hover {
+  background: linear-gradient(180deg, rgba(248, 113, 113, 0.22) 0%, rgba(248, 113, 113, 0.1) 100%);
+}
+
+/* Custom subtle scrollbars for phone viewport and code explorer */
+.fams-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.fams-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.fams-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+.fams-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 143, 63, 0.45);
+}
+
+@keyframes famsFadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fams-enter {
+  animation: famsFadeSlide 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fams-enter {
+    animation: none;
+  }
+}

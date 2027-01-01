@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FamsBot" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E0F12</item>
+        <item name="android:statusBarColor">#0E0F12</item>
+        <item name="android:navigationBarColor">#0E0F12</item>
+    </style>
+
+    <style name="Theme.FamsBot.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0E0F12</item>
+        <item name="postSplashScreenTheme">@style/Theme.FamsBot</item>
+    </style>
+</resources>

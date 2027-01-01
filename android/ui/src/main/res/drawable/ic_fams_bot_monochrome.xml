@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Icône adaptive monochrome simplifiée (mascotte robot + couronne + F) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,30 L45,22 L54,27 L63,22 L67,30 L67,34 L41,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,42 C34,36.5 38.5,32 44,32 L64,32 C69.5,32 74,36.5 74,42 L74,60 C74,65.5 69.5,70 64,70 L44,70 C38.5,70 34,65.5 34,60 Z M41,45 L41,57 C41,60.3 43.7,63 47,63 L61,63 C64.3,63 67,60.3 67,57 L67,45 C67,41.7 64.3,39 61,39 L47,39 C43.7,39 41,41.7 41,45 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,51 C44,48 49,48 51,51 M57,51 C59,48 64,48 64,51"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,46 L33,46 L33,57 L29,57 C27.3,57 26,55.7 26,54 L26,49 C26,47.3 27.3,46 29,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,46 L79,46 C80.7,46 82,47.3 82,49 L82,54 C82,55.7 80.7,57 79,57 L75,57 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,74 L62,74 L60,78 L52,78 L51,81 L59,81 L57.5,84 L50.5,84 L48,88 L44,88 Z" />
+</vector>
